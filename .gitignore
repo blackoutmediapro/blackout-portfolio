@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.cr3
+*.cr2
+*.arw
+*.nef
+*.dng
+*.raw
+*.psd
+*.mov
+*.mp4
+*.mxf
+*.braw
+*.lrcat
+__pycache__/
